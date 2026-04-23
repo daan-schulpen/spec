@@ -1,0 +1,7 @@
+{
+  "_comment": "Configuration for spec-driven development hooks. Fill in the commands for your project's toolchain. /init-project will do this automatically.",
+  "testCommand": "TODO: your test command (e.g., 'npx vitest run', 'pytest', 'go test ./...')",
+  "lintCommand": "TODO: your lint command (e.g., 'npx eslint $FILE', 'ruff check $FILE') or null if not used. Use $FILE as a placeholder for the edited file path.",
+  "formatCommand": "TODO: your format command (e.g., 'npx prettier --write $FILE', 'black $FILE') or null if not used. Use $FILE as a placeholder for the edited file path.",
+  "testFilePattern": "TODO: glob pattern for test files (e.g., '**/*.test.*,**/*.spec.*,**/tests/**')"
+}
